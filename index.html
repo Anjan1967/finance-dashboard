@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Finance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>💰 Finance Dashboard</h1>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Balance</h3>
+<h2 id="balance">₹0</h2>
+</div>
+
+<div class="card">
+<h3>Income</h3>
+<p id="income">₹0</p>
+</div>
+
+<div class="card">
+<h3>Expense</h3>
+<p id="expense">₹0</p>
+</div>
+
+</div>
+
+<h3>Add Transaction</h3>
+
+<input type="text" id="text" placeholder="Description">
+
+<input type="number" id="amount" placeholder="Amount (+income / -expense)">
+
+<select id="category">
+
+<option>Food</option>
+<option>Transport</option>
+<option>Bills</option>
+<option>Shopping</option>
+<option>Salary</option>
+
+</select>
+
+<button onclick="addTransaction()">Add</button>
+
+<h3>History</h3>
+
+<ul id="list"></ul>
+
+<h3>Expense by Category</h3>
+
+<canvas id="chart"></canvas>
+
+<button onclick="downloadCSV()">Download Report</button>
+
+<footer>
+Made by Anjan Brahmachari
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
